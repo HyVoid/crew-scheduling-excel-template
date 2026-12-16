@@ -366,7 +366,7 @@ These related toolkits support adjacent stages of contractor estimating, project
 - **[commercial-plumbing-estimating](https://github.com/HyVoid/commercial-plumbing-estimating)** — Estimate and audit commercial MEP bid pricing from takeoff to final submission before scheduling awarded work.
 - **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
 - **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Analyze project labor hours, cost allocation, and margin drift across active jobs once work is underway.
-- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Consolidate annual payroll spending, contracted hours, overtime ratios, and team utilization into one cross-department workforce capacity framework.
+- **[workforce-payroll-planning-](https://github.com/HyVoid/workforce-payroll-planning-)** — Consolidate annual payroll spending, contracted hours, overtime ratios, and team utilization into one cross-department workforce capacity framework.
 - **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Apply a related labor-capacity and staffing decision model to production schedules and shift-based operations.
 
 ---
