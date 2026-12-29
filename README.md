@@ -8,9 +8,9 @@
 
 This **painting contractor capacity planning template** is a structured **Excel crew scheduling workbook** that turns moving project dates into a 12-month weekly view of crew demand, spare capacity, and staffing gaps. Built for painting contractors and field-service teams managing a fixed core crew across overlapping jobs, this **resource management spreadsheet** helps you catch overloaded weeks early, quantify exact painter shortages, and evaluate schedule shifts or subcontracting—without adopting enterprise ERP software.
 
-> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/crew-scheduling-excel-template/) — Explore a representative crew-capacity and overlap workflow in your browser with no signup or installation. This trial demonstrates the problem-solving process; it does not include the full offline workbook structure, persistent records, or complete Excel analysis environment.
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/crew-scheduling-excel-template/). Explore a representative crew-capacity and overlap workflow in your browser with no signup or installation. This trial demonstrates the problem-solving process; it does not include the full offline workbook structure, persistent records, or complete Excel analysis environment.
 >
-> **Use the Excel workbench:** [Get the Excel Crew Scheduling Workbook](https://theseusworkshop.com/l/kdeki?utm_source=github&utm_medium=GitHub%20README) — Use the complete 5-sheet `.xlsx` workbook for offline operation, permanent project records, audit trails, customizable setup parameters, and recurring 12-month workforce planning.
+> **Use the Excel workbench:** [Get the Excel Crew Scheduling Workbook](https://theseusworkshop.com/l/kdeki?utm_source=github&utm_medium=GitHub%20README). Use the complete 5-sheet `.xlsx` workbook for offline operation, permanent project records, audit trails, customizable setup parameters, and recurring 12-month workforce planning.
 
 ---
 
@@ -352,12 +352,13 @@ _Privacy & reporting reminder: Share anonymized or synthetic sample data only. D
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/kdeki?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View Crew Scheduling & Capacity Planner in the Workshop](https://theseusworkshop.com/l/kdeki?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -379,14 +380,19 @@ The downloadable Excel workbook distributed via Theseus Workshop is provided und
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Crew Scheduling & Capacity Planner in the Workshop](https://theseusworkshop.com/l/kdeki?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
